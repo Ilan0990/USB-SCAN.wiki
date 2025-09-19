@@ -11,5 +11,5 @@
 - Va sur le site officiel : https://code.visualstudio.com/
 
 # Exemple de programme
-voir onglet code 'USB-SCAN.pgy'
+voir onglet code 'USB-SCAN.py'
 
