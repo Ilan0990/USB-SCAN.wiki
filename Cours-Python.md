@@ -11,7 +11,7 @@
 - Va sur le site officiel : https://code.visualstudio.com/
 
 # Exemple de programme
-Voir onglet code 'USB-SCAN.py'
+- Voir onglet code 'USB-SCAN.py'
 
 # Mémento Python 3
 https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf
