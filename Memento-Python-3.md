@@ -1,0 +1,1 @@
+https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf
