@@ -35,5 +35,19 @@
 **indentation représenté par des espaces**
 - Imports modules :
 **import,from** 
+- Instruction Concordance :
+**match,case**
+- Maths 
+**abs,round,pow,sin,cos,sqrt,log,ceil,floor**
+- Exceptions sur Erreurs
+**raise,try,except**
+- Instruction Boucle Conditionnelle
+**while**
+- Contrôle de boucle
+**break,continue,else**
+- Instruction Boucle Itérative
+** for in**
+- Affichage
+**print**
 
 
