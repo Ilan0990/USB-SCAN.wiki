@@ -29,12 +29,10 @@
 **x=, a=b=c=x, y,z,r=x, a,b=b,a, a,*b=seq, *a,b=seq, x+=3, x-=2, x=None, del x**
 - Indexation conteneurs séquences :
 **1st, len(lst), del ist,**
--Logique booléenne :
+- Logique booléenne :
 **a and b, a or b, not a**
-
 - Bloc d'instructions :
 **indentation représenté par des espaces**
-
 - Imports modules :
 **import,from** 
 
