@@ -32,10 +32,10 @@
 -Logique booléenne :
 **a and b, a or b, not a**
 
--Bloc d'instructions :
+- Bloc d'instructions :
 **indentation représenté par des espaces**
 
--Imports modules :
+- Imports modules :
 **import,from** 
 
 
