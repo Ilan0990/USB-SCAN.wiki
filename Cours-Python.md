@@ -49,5 +49,8 @@
 ** for in**
 - Affichage
 **print**
+- Saisie
+**input**
+
 
 
