@@ -31,8 +31,10 @@
 **1st, len(lst), del ist,**
 -Logique booléenne :
 **a and b, a or b, not a**
+
 -Bloc d'instructions :
 **indentation représenté par des espaces**
+
 -Imports modules :
 **import,from** 
 
