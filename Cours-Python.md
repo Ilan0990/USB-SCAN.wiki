@@ -46,11 +46,26 @@
 - Contrôle de boucle
 **break,continue,else**
 - Instruction Boucle Itérative
-** for in**
+**for in,if**
 - Affichage
 **print**
 - Saisie
 **input**
+- Opérations Génériques sur Conteneurs
+**len (c),min(c),max(c),sum(c),sorted(c),enumerate (c),zip(c1,c2),all(c),any(c),reversed(c),c.index,c*5, c,count(val)**
+- Séquences d'Entiers
+**range([début],fin,[,pas])**
+- Opérations sur Listes
+**lst.append,lst.extend,lst.insert,lst.remove,lst.pop,lst.sort**
+- Définition de Fonction
+**def,return,global,tuple,dict**
+- Opérations sur Dictionnaires
+**d.clear(),d.keys(),d.values(),d.items(),d.pop(),d.popitem(),d.get(),d.setdefault()**
+- Opérations sur Ensembles
+**s.update(),s.copy(),s.add(),s.remove(),s.discard(),s.clear(),s.pop()**
+- Appel de fonction
+**r = fct()**
+
 
 
 
