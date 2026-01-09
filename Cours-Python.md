@@ -65,6 +65,10 @@
 **s.update(),s.copy(),s.add(),s.remove(),s.discard(),s.clear(),s.pop()**
 - Appel de fonction
 **r = fct()**
+- Opérations sur chaines
+**s.startswith(),s.endswith(),s.count(),s.index(),s.is...(),s.isalpha(),s.strip(),s.partition(),s.find(),s.upper(),s.lower(),s.title(),s.swapcase(),s.casfold(),s.cappitalize(),s.center(),s.1just(),s.rjust(),s.zfill(),s.encode(),s.split(),s.join(),s.removeprefix(),s.removesuffix(),s.format()**
+- Fichiers
+**f = open, f.write(),f.writelines(),f.read(),f.readlines(),f.readline(),f.close(),f.flush(),f.truncate(),f.tell(),f.seek()**
 
 
 
