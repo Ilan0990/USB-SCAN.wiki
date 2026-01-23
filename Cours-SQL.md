@@ -3,3 +3,4 @@ SQL (Structured Query Language) est le langage qui permet de créer, lire, modif
 # Installation SQLite
 https://sqlite.org/index.html
 # [Mémento SQL](https://antoinepernot.fr/data/Memento-SQL.pdf)
+# [Mémento Python/SQL](https://python.antoinepernot.fr/doc/Memento-Python.pdf)
