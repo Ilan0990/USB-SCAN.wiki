@@ -1,0 +1,1 @@
+La programmation orientée objet (POO) sert à organiser le code de manière plus modulaire, flexible et réutilisable en le structurant autour d'objets qui représentent des entités du monde réel. Chaque objet est une instance d'une classe et possède des propriétés (ou attributs) et des méthodes (ou fonctions) qui définissent son comportement.
