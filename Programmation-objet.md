@@ -59,5 +59,9 @@ __init__ est une fonction définit par python qui permet initialiser un objet à
  # __init__ s'exécute à nouveau pour ce nouvel objet
 ```
 
-Dans l'exemple au dessus, on paramètres la couleur est la marque de la voiture à chaque fois que l'on crée un objet dans la classe voiture et on les stocks
+Dans l'exemple au dessus, on paramètres la couleur et la marque de la voiture à chaque fois que l'on crée un objet dans la classe voiture et on les stocks, le constructeur peux disposer d'un nombre quelconque de paramètres ou éventuellement aucun.
+
+## Paramètres Self ##
+
+Le paramètres Self permet accéder à ses propres données.
 
