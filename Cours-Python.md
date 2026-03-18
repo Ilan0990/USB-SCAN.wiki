@@ -46,7 +46,9 @@
 - Contrôle de boucle
 **break,continue,else**
 - Instruction Boucle Itérative
-**for in,if**
+**for in**
+- Instruction Conditionnelle
+**if**
 - Affichage
 **print**
 - Saisie
