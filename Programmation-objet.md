@@ -2,9 +2,9 @@
 
 La programmation orientée objet (POO) organise le code en "objets" qui regroupent des données et des actions liées. Cela permet de mieux structurer le code, de le rendre plus facile à réutiliser et à étendre.
 
-Explication simple de programmation objet : c'est comme un model de CV auquel chacun apporte ca variante de ce même model
+Explication simple de programmation objet : c'est comme un modèle de CV auquel chacun apporte sa variante de ce même modèle
 
-La programmation objet regroupe les donné et les actions
+La programmation objet regroupe les données et les actions
 
 ## Définir une classe ##
 
