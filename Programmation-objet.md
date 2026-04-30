@@ -14,7 +14,7 @@ Pour définir une classe, il faut faire la commande suivante :
 
 Je viens de définir une classe qui s'appelle Voiture (c'est comme si on venait de créer le modèle et le plan de la voiture). Il faut toujours attribuer une majuscule et finir par deux petits points.
 
-# Créer un objet (Instance) #
+## Créer un objet (Instance) ##
 
 Pour créer un objet en Python, il faut forcément avoir créé une classe avant. Dans mon cas, j'ai déjà une classe que j'ai nommée Voiture. Je peux donc créer autant d'objets que je veux avec la commande suivante : 
 
@@ -60,6 +60,6 @@ Le constructeur `__init__`
 
 Dans l'exemple ci-dessus, on paramètre la couleur et la marque de la voiture chaque fois que l'on crée un objet dans la classe Voiture et on les stocke. Le constructeur peut disposer d'un nombre quelconque de paramètres ou éventuellement aucun.
 
-# Paramètre self #
+## Paramètre self ##
 
 Le paramètre self permet d'accéder à ses propres données. Il est nécessaire dans toutes les méthodes de la classe pour manipuler les attributs de l'instance de l'objet.
