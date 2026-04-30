@@ -6,7 +6,7 @@ Explication simple de la programmation objet : c'est comme un modèle de CV auqu
 
 La programmation objet regroupe les données et les actions.
 
-Définir une classe
+## Définir une classe ##
 
 Pour définir une classe, il faut faire la commande suivante :
 
