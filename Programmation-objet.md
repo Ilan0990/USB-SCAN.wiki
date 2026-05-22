@@ -26,38 +26,38 @@ Le constructeur `__init__`
 
 `__init__` est une fonction définie par Python qui permet d'initialiser un objet à chaque fois que l'on en crée un dans une classe. Elle s'exécute automatiquement chaque fois que l'on crée un objet.
 
-```````class Voiture:```````
+```class Voiture:
 
-    ````def __init__(self, couleur, marque):````
+    def __init__(self, couleur, marque):
 
-        ````# Ces instructions s'exécutent automatiquement````
+        # Ces instructions s'exécutent automatiquement
 
-        ````print(f"Création d'une voiture {marque} {couleur}")````
+        print(f"Création d'une voiture {marque} {couleur}")
 
-        ````self.couleur = couleur  # Stocke la couleur````
+        self.couleur = couleur  # Stocke la couleur
 
-        ````self.marque = marque    # Stocke la marque````
+        self.marque = marque    # Stocke la marque
 
-        ````self.vitesse = 0        # Initialise la vitesse à 0````
+        self.vitesse = 0        # Initialise la vitesse à 0
 
-````# Création d'objets (appel de la classe)````
+# Création d'objets (appel de la classe)
 
-````ma_voiture = Voiture("rouge", "Renault")````
+ma_voiture = Voiture("rouge", "Renault")
 
-````# __init__ s'exécute automatiquement`````
+# __init__ s'exécute automatiquement
 
-````# Affiche : "Création d'une voiture Renault rouge"````
+# Affiche : "Création d'une voiture Renault rouge"
 
-````# ma_voiture.couleur = "rouge"````
+# ma_voiture.couleur = "rouge"
 
-````# ma_voiture.marque = "Renault"````
+# ma_voiture.marque = "Renault"
 
-````# ma_voiture.vitesse = 0````
+# ma_voiture.vitesse = 0
 
-````ta_voiture = Voiture("bleue", "Peugeot")````
+ta_voiture = Voiture("bleue", "Peugeot")
 
-````# __init__ s'exécute à nouveau pour ce nouvel objet`````
-
+# __init__ s'exécute à nouveau pour ce nouvel objet
+```
 Dans l'exemple ci-dessus, on paramètre la couleur et la marque de la voiture chaque fois que l'on crée un objet dans la classe Voiture et on les stocke. Le constructeur peut disposer d'un nombre quelconque de paramètres ou éventuellement aucun.
 
 ## Paramètre self ##
